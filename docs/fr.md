@@ -112,3 +112,5 @@ pas piloté par Gladys : réglez-le sur l'appareil.
 **Tester la connexion** lit l'appareil et affiche son état (ou, avant
 l'intervalle, le dernier état et l'heure de la prochaine lecture). Les journaux de
 l'intégration ne contiennent ni mot de passe, ni jeton, ni cookie.
+
+my-PV et son logo sont des marques de my-PV GmbH.

@@ -80,3 +80,4 @@
   answer a UDP broadcast): to look at.
 - Test with a real device and a real cloud account; check the sign of
   `surplus` and the meaning of `power_grid` on the HEA•THOR.
+- 2026-12-08 — Logo: permitted; header logo of https://www.my-pv.com/en/ (inline SVG, saved as is in assets/logo.svg); https://www.my-pv.com/en/impressum/ only has a general copyright clause (no change, no use on other sites without permission), no logo rule; holder read in the footer: my-PV GmbH.

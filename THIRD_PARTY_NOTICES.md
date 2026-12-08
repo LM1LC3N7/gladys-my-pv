@@ -61,3 +61,5 @@ default, 65 °C at most), the boost is refused while the boost setpoint of the
 device is above that ceiling, and each command reads the settings again right
 before writing; the firmware update, factory reset, reboot, legionella and
 network settings of py-mypv are not ported.
+
+my-PV and its logo are trademarks of my-PV GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by my-PV GmbH.

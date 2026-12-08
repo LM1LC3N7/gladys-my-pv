@@ -107,3 +107,5 @@ controlled by Gladys: set it on the device.
 **Test the connection** reads the device and shows its state (or, before the
 interval, the last state and when the next read comes). The logs of the
 integration never hold a password, a token nor a cookie.
+
+my-PV and its logo are trademarks of my-PV GmbH.

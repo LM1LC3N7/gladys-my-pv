@@ -51,3 +51,5 @@ what is left: [TODO.md](TODO.md).
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE).
+
+my-PV and its logo are trademarks of my-PV GmbH.
